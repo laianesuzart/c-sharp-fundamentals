@@ -1,6 +1,6 @@
-﻿using c__fundamentals.Utils;
+﻿using c_sharp_fundamentals.Utils;
 
-namespace c__fundamentals;
+namespace c_sharp_fundamentals;
 
 public class User
 {

@@ -1,4 +1,4 @@
-﻿namespace c__fundamentals;
+﻿namespace c_sharp_fundamentals;
 
 public class Calculator(double a, double b)
 {

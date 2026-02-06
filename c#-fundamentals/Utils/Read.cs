@@ -1,4 +1,4 @@
-﻿namespace c__fundamentals.Utils;
+﻿namespace c_sharp_fundamentals.Utils;
 
 public class Read
 {
